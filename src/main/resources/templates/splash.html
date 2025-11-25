@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SyncFinance Loading...</title>
+
+  <style>
+    body {
+      background: #add1ff;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-family: Arial, sans-serif;
+    }
+
+    /* LOGO */
+    .logo {
+      width: 300px;
+      margin-bottom: 30px;
+    }
+
+    /* SPINNER */
+    .spinner {
+      border: 6px solid #d0d7ff;
+      border-top: 6px solid #1E3A8A; /* navy blue */
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+
+  <!-- Auto redirect after 2 seconds -->
+  <meta http-equiv="refresh" content="2;URL=/welcome" />
+</head>
+
+<body>
+<img src="/images/full-logo.png" class="logo" alt="SyncFinance Logo">
+<div class="spinner"></div>
+</body>
+</html>
